@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Operations Center (SOC) Live Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🛡️ Security Log & Threat Engine</h1>
+        <div id="ws-status" class="status-badge">Connecting...</div>
+    </header>
+
+    <div class="dashboard-grid">
+        <!-- Live Logs Feed -->
+        <div class="card">
+            <h2>Live Ingested Logs Feed</h2>
+            <div id="logs-feed" class="feed-container">
+                <div class="feed-item">Waiting for incoming log telemetry...</div>
+            </div>
+        </div>
+
+        <!-- Live Threat Alerts Feed -->
+        <div class="card alert-card">
+            <h2 class="alert-title">🚨 Real-Time Threat Alerts</h2>
+            <div id="alerts-feed" class="feed-container">
+                <div class="feed-item">No active threats detected.</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

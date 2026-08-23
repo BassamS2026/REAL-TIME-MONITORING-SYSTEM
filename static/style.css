@@ -1,0 +1,92 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #38bdf8;
+}
+
+.status-badge {
+    background-color: #065f46;
+    color: #34d399;
+    padding: 5px 10px;
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 10px;
+}
+
+.feed-container {
+    max-height: 400px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.feed-item {
+    background-color: #0f172a;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border-left: 4px solid #64748b;
+    font-size: 0.9rem;
+}
+
+.feed-item.high, .feed-item.critical {
+    border-left-color: #ef4444;
+}
+
+.feed-item.medium {
+    border-left-color: #f59e0b;
+}
+
+.feed-item.info, .feed-item.low {
+    border-left-color: #3b82f6;
+}
+
+.meta {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    margin-top: 5px;
+}
